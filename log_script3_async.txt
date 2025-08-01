@@ -1,0 +1,80 @@
+[01/08/2025 16:51:43] ERROR - Erreur scraping https://www.vinted.fr/items/6790887158-housse-hugo-boss?referrer=catalog: Page.goto: net::ERR_ABORTED at https://www.vinted.fr/items/6790887158-housse-hugo-boss?referrer=catalog
+Call log:
+  - navigating to "https://www.vinted.fr/items/6790887158-housse-hugo-boss?referrer=catalog", waiting until "load"
+
+[01/08/2025 16:51:43] ERROR - Erreur scraping https://www.vinted.fr/items/6790818880-sacoche-mixte?referrer=catalog: Page.goto: net::ERR_ABORTED at https://www.vinted.fr/items/6790818880-sacoche-mixte?referrer=catalog
+Call log:
+  - navigating to "https://www.vinted.fr/items/6790818880-sacoche-mixte?referrer=catalog", waiting until "load"
+
+[01/08/2025 16:51:43] ERROR - Erreur scraping https://www.vinted.fr/items/6791207521-bonnet-camouflage?referrer=catalog: Page.goto: net::ERR_ABORTED at https://www.vinted.fr/items/6791207521-bonnet-camouflage?referrer=catalog
+Call log:
+  - navigating to "https://www.vinted.fr/items/6791207521-bonnet-camouflage?referrer=catalog", waiting until "load"
+
+[01/08/2025 16:51:43] ERROR - Erreur scraping https://www.vinted.fr/items/6790762659-nike-runnig?referrer=catalog: Page.goto: net::ERR_ABORTED at https://www.vinted.fr/items/6790762659-nike-runnig?referrer=catalog
+Call log:
+  - navigating to "https://www.vinted.fr/items/6790762659-nike-runnig?referrer=catalog", waiting until "load"
+
+[01/08/2025 16:54:04] ERROR - Erreur scraping https://www.vinted.fr/items/6790752606-nike-korte-broek?referrer=catalog: Page.goto: net::ERR_ABORTED at https://www.vinted.fr/items/6790752606-nike-korte-broek?referrer=catalog
+Call log:
+  - navigating to "https://www.vinted.fr/items/6790752606-nike-korte-broek?referrer=catalog", waiting until "load"
+
+[01/08/2025 16:54:04] ERROR - Erreur scraping https://www.vinted.fr/items/6790571018-schwarze-jorts-von-pull-bear?referrer=catalog: Page.goto: net::ERR_ABORTED at https://www.vinted.fr/items/6790571018-schwarze-jorts-von-pull-bear?referrer=catalog
+Call log:
+  - navigating to "https://www.vinted.fr/items/6790571018-schwarze-jorts-von-pull-bear?referrer=catalog", waiting until "load"
+
+[01/08/2025 16:54:04] ERROR - Erreur scraping https://www.vinted.fr/items/6790653591-hm-pullover?referrer=catalog: Page.goto: net::ERR_ABORTED at https://www.vinted.fr/items/6790653591-hm-pullover?referrer=catalog
+Call log:
+  - navigating to "https://www.vinted.fr/items/6790653591-hm-pullover?referrer=catalog", waiting until "load"
+
+[01/08/2025 16:54:04] ERROR - Erreur scraping https://www.vinted.fr/items/6790887158-housse-hugo-boss?referrer=catalog: Page.goto: net::ERR_ABORTED at https://www.vinted.fr/items/6790887158-housse-hugo-boss?referrer=catalog
+Call log:
+  - navigating to "https://www.vinted.fr/items/6790887158-housse-hugo-boss?referrer=catalog", waiting until "load"
+
+[01/08/2025 16:56:58] ERROR - Erreur scraping https://www.vinted.fr/items/6790653591-hm-pullover?referrer=catalog: Page.goto: net::ERR_ABORTED at https://www.vinted.fr/items/6790653591-hm-pullover?referrer=catalog
+Call log:
+  - navigating to "https://www.vinted.fr/items/6790653591-hm-pullover?referrer=catalog", waiting until "load"
+
+[01/08/2025 16:56:58] ERROR - Erreur scraping https://www.vinted.fr/items/6790887158-housse-hugo-boss?referrer=catalog: Page.goto: net::ERR_ABORTED at https://www.vinted.fr/items/6790887158-housse-hugo-boss?referrer=catalog
+Call log:
+  - navigating to "https://www.vinted.fr/items/6790887158-housse-hugo-boss?referrer=catalog", waiting until "load"
+
+[01/08/2025 16:56:58] ERROR - Erreur scraping https://www.vinted.fr/items/6791111738-nike-regenjacke?referrer=catalog: Page.goto: net::ERR_ABORTED at https://www.vinted.fr/items/6791111738-nike-regenjacke?referrer=catalog
+Call log:
+  - navigating to "https://www.vinted.fr/items/6791111738-nike-regenjacke?referrer=catalog", waiting until "load"
+
+[01/08/2025 16:56:58] ERROR - Erreur scraping https://www.vinted.fr/items/6791139431-burton-bandana?referrer=catalog: Page.goto: net::ERR_ABORTED at https://www.vinted.fr/items/6791139431-burton-bandana?referrer=catalog
+Call log:
+  - navigating to "https://www.vinted.fr/items/6791139431-burton-bandana?referrer=catalog", waiting until "load"
+
+[01/08/2025 16:59:41] ERROR - Erreur scraping https://www.vinted.fr/items/6790784096-t-shirt-santa-cruz?referrer=catalog: Page.goto: net::ERR_ABORTED at https://www.vinted.fr/items/6790784096-t-shirt-santa-cruz?referrer=catalog
+Call log:
+  - navigating to "https://www.vinted.fr/items/6790784096-t-shirt-santa-cruz?referrer=catalog", waiting until "load"
+
+[01/08/2025 16:59:41] ERROR - Erreur scraping https://www.vinted.fr/items/6791496430-tshirt-olivgrun?referrer=catalog: Page.goto: net::ERR_ABORTED at https://www.vinted.fr/items/6791496430-tshirt-olivgrun?referrer=catalog
+Call log:
+  - navigating to "https://www.vinted.fr/items/6791496430-tshirt-olivgrun?referrer=catalog", waiting until "load"
+
+[01/08/2025 16:59:41] ERROR - Erreur scraping https://www.vinted.fr/items/6791496527-nike-air-max?referrer=catalog: Page.goto: net::ERR_ABORTED at https://www.vinted.fr/items/6791496527-nike-air-max?referrer=catalog
+Call log:
+  - navigating to "https://www.vinted.fr/items/6791496527-nike-air-max?referrer=catalog", waiting until "load"
+
+[01/08/2025 16:59:41] ERROR - Erreur scraping https://www.vinted.fr/items/6791496586-fischerhut-puez-hemp-von-salewa?referrer=catalog: Page.goto: net::ERR_ABORTED at https://www.vinted.fr/items/6791496586-fischerhut-puez-hemp-von-salewa?referrer=catalog
+Call log:
+  - navigating to "https://www.vinted.fr/items/6791496586-fischerhut-puez-hemp-von-salewa?referrer=catalog", waiting until "load"
+
+[01/08/2025 17:15:06] ERROR - Erreur traitement annonce https://www.vinted.fr/member/237193456 : Page.text_content: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("h1.web_ui__Text__title")
+
+[01/08/2025 17:21:10] ERROR - Erreur traitement annonce https://www.vinted.fr/member/237193456 : Page.text_content: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("h1.web_ui__Text__title")
+
+[01/08/2025 17:23:13] ERROR - Erreur traitement annonce https://www.vinted.fr/member/237193456 : Page.text_content: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("h1.web_ui__Text__title")
+
+[01/08/2025 17:23:55] ERROR - Erreur traitement annonce https://www.vinted.fr/items/6790938985-pull-over?referrer=catalog : Page.text_content: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("span.web_ui__Text__body.web_ui__Text__clickable")
+
